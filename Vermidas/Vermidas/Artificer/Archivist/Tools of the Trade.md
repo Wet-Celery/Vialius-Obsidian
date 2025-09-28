@@ -1,0 +1,1 @@
+If you craft a magic item in the scroll category, it takes you a quarter of the normal time, and it costs you half as much of the usual gold.

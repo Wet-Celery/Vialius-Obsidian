@@ -1,0 +1,5 @@
+What are the best ways to store vast amounts of information? That question has occupied chroniclers and librarians for centuries. Scrolls and books were the finest information-storing methods for a long time, but the first [Archivists](https://dnd5e.wikidot.com/artificer:archivist-ua) imagined something greater: storing information in a real or an artificial mind. What library could match a mental archive capable of accessing information in seconds? As they work towards this goal, Archivists have become masters of storing knowledge and creating artificial intelligences fueled by magic. These techniques have yet to be perfected and institutionalized, and of all artificers, archivists are on the cutting edge of arcane science.
+
+[[Vermidas/Artificer/Archivist/Tools of the Trade]]
+[[Vermidas/Artificer/Archivist/Artificial Mind]]
+[[Vermidas/Artificer/Archivist/Mind Network]]

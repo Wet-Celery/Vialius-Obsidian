@@ -1,0 +1,1 @@
+You gain two tool proficiencies of your choice, selected from the Player's Handbook.

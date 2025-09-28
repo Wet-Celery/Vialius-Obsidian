@@ -1,0 +1,5 @@
+-1 Saving Throw
+-1 Deception
+-1 Intimidation
+-1 Performance
+-1 Persuasion

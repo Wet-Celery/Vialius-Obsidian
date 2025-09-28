@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"a49ad4c0f9f39d96","type":"text","text":"Prime Soul is activated","x":-2020,"y":-155,"width":250,"height":60},
+		{"id":"ff3246bb3a38c7ab","type":"text","text":"First Wayfarers are created","x":-1560,"y":-155,"width":250,"height":60},
+		{"id":"ec5ed34268af9976","x":-860,"y":-155,"width":250,"height":60,"type":"text","text":"___ Arrives to replace Vermidas"},
+		{"id":"5470e00da7f2b758","x":-1200,"y":-155,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"776c26ffc6e25a29","fromNode":"a49ad4c0f9f39d96","fromSide":"right","toNode":"ff3246bb3a38c7ab","toSide":"left","label":"46 Years"},
+		{"id":"73894704bffc5d4b","fromNode":"a49ad4c0f9f39d96","fromSide":"bottom","toNode":"ec5ed34268af9976","toSide":"bottom","label":"362 Years"},
+		{"id":"7325ddde0b4041c7","fromNode":"ff3246bb3a38c7ab","fromSide":"right","toNode":"5470e00da7f2b758","toSide":"left"},
+		{"id":"5e9e8e0e99b84732","fromNode":"5470e00da7f2b758","fromSide":"right","toNode":"ec5ed34268af9976","toSide":"left"}
+	]
+}
